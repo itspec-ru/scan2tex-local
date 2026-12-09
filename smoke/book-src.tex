@@ -1,0 +1,22 @@
+\documentclass{article}
+\usepackage{fontspec}
+\usepackage{polyglossia}
+
+\setmainlanguage{russian}
+\setotherlanguage{english}
+
+% Задаем основной шрифт
+\setmainfont{Times New Roman}
+
+% ЯВНО указываем шрифт для кириллицы
+\newfontfamily\cyrillicfont{Times New Roman}[Script=Cyrillic]
+\newfontfamily\cyrillicfonttext{Times New Roman}[Script=Cyrillic]
+
+\begin{document}
+
+Привет, мир! Hello world!
+
+Это обычный текст. А это \textbf{жирный текст на русском} и \textbf{\textit{bold italic вперемешку}}.
+
+Здесь мы используем \textit{курсив для выделения важных слов} (и \textit{english italic} тоже работает).
+\end{document}

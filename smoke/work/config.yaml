@@ -1,0 +1,18 @@
+configVersion: 1
+title: Название книги
+author: Имя автора
+languages:
+- russian
+- english
+fonts:
+  mainFont: Liberation Serif
+  monoFont: Liberation Mono
+  headingFont: null
+  sansFont: null
+  familyOverrides: {}
+  styleOverrides: {}
+defaultFontSizePt: 10.0
+linespread: 1.0
+perPageFiles: true
+rasterDpi: 300
+

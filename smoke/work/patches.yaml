@@ -1,0 +1,13 @@
+patchVersion: 1
+rules:
+- comment: "Example: fix a recurring OCR error on page 7"
+  match: u
+  replacement: ш
+  regex: false
+  flags: []
+  page: 7
+  block: null
+  style: null
+  minFontSizePt: null
+  maxFontSizePt: null
+
